@@ -14,6 +14,7 @@ function renderPage(content)
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BMI Calculator</title>
+    <link rel="stylesheet" href="/style.css">
 </head>
 <body>
     <div class="container">
@@ -28,6 +29,11 @@ function renderPage(content)
 app.get("/", function (req, res)
 {
     res.sendFile(path.join(__dirname, "index.html"));
+});
+
+app.get("/style.css", function (req, res)
+{
+    res.sendFile(path.join(__dirname, "style.css"));
 });
 
 app.post("/calculate-bmi", function (req, res)
