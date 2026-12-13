@@ -1,6 +1,6 @@
 # Assignment 1: BMI Calculator with Routing in Node.js
 
-**Student Name:** Yegor Pribylev  
+**Name:** Yegor Pribylev  
 **Group:** `SE-2514`
 
 ## Objective
