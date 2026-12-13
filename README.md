@@ -63,10 +63,8 @@ Implemented both client-side and server-side checks to reject empty inputs, non-
 
 ---
 
-## Summary & Reflection
+## Summary
 
 Through this assignment, I learned how the HTTP request–response cycle works in a Node.js + Express backend: serving an HTML form on `GET /`, parsing submitted form data with `express.urlencoded`, validating user input on both client and server sides, calculating the BMI value, and returning a styled HTML response.
 
-## AI Tools Disclosure
 
-- **AI Assistant:** Used to help understand the Node.js, Express.js, and HTTP routing fundamentals applied in this assignment, as well as to assist in structuring and formatting this `README.md` report. All application code was written and tested independently.
