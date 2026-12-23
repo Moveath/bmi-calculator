@@ -1,7 +1,5 @@
 # Assignment 1: BMI Calculator with Routing in Node.js
 
-[Assignment 2 — Portfolio API and report](assignment-2/README.md)
-
 **Name:** Yegor Pribylev  
 **Group:** `SE-2514`
 
